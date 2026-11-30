@@ -1,0 +1,11 @@
+openai
+chromadb
+sentence-transformers
+pymupdf
+pandas
+gradio
+torch
+netmiko
+paramiko
+openpyxl
+python-dotenv
